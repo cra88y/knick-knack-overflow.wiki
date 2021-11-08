@@ -1,15 +1,19 @@
-### View Questions
-- As a logged in or logged out user, I want to be able to view a selection of the most recent questions.
-  - When I'm on the /questions page:
-    - I can view the ten most recently posted questions.
-      - So that I can read and interact with the questions of my fellow knick-knackers.
+### Sign Up
+* As an unregistered and unauthorized user, I want to be able to sign up through a page form.
+* When I'm on the "/signup" page:
+  * I would like to be able to enter an email, username, and password on a clearly organized form.
+  * I would like the website to log me in after completing the sign-up form in order to immediately access the site's functionality.
+  * When I enter invalid data on the sign-up form:
+    * I would like the website to display a list of the validations I failed to meet, and then repopulate the form with the valid entries 
+(excluding password) so that I may retry without needing to refill forms I entered valid data into.
 
-
-### Create Questions
-- As a logged in user, I want to be able to create new questions.
-  * When I'm on the /new-questions page:
-    * I can write and submit a new question.
-      * So that ask the community about my knick-knacks.
+### Log in
+* As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
+* When I'm on the "/login" page:
+  * I would like to be able to enter my email and password on a clearly organized form.
+  * I would like the website to log me in after completing the sign-in form in order to immediately access the site's functionality.
+  * When I enter invalid data on the log-up form:
+    * I would like the website to display a list of the validations I failed to meet, and then repopulate the form with the valid entries (excluding password) so that I may retry without needing to refill forms I entered valid data into.
 
 ### **Demo User**
  * As an unregistered and unauthorized user, I would like an easily accessible and clear button on both the /signup and /login pages to 
@@ -23,27 +27,30 @@
 * While on any page of the site:
  * I can log out of my account and be redirected to the home page showing recently asked questions.
    * So that I can easily log out to keep my information secure.
- 
+
+### View Questions
+- As a logged in or logged out user, I want to be able to view a selection of the most recent questions.
+  - When I'm on the /questions page:
+    - I can view the ten most recently posted questions.
+      - So that I can read and interact with the questions of my fellow knick-knackers.
 
 
+### Create Questions
+- As a logged in user, I want to be able to create new questions.
+  * When I'm on the /new-questions page:
+    * I can write and submit a new question.
+      * So that ask the community about my knick-knacks.
 
 ### Update A Question
 - Given I am a LOGGED IN user, and I want to be able to edit any of the questions that I posted
 by going to the page associated with that question, by clicking an edit button.
-
     - When I'm on ```/questions/:id``` page...
-
         - Then I can chose to edit the question on that page owned by ME...
-
             - So that I can clarify or change any part of my question.
 
 ### Delete a Question
 - Given I am a LOGGED IN user, and I want to be able to delete any of the questions I have myself written by navigating the that questions page, and clicking a delete button.
-    
     - When I am on ```/questions/:id``` page...
-
         - Then I can chose to click a delete button (provided that question is owned by me)...
-            
             - Which well then pop up a confirm model...
-
                 - So I may remove a question from the website I no longer wish people can see.
