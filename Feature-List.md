@@ -17,5 +17,5 @@
 # Search function
   - logged in and logged out users can search by question
 
-5. Vote system
+# Vote system
  - logged in users can upvote and downvote answers
