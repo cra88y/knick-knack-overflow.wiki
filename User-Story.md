@@ -1,4 +1,4 @@
-### User Story - Update A Question
+### Update A Question
 - As a LOGGED IN user, I want to be able to edit any of the questions that I posted
 by going to the page associated with that question, by clicking an edit button.
 
@@ -8,7 +8,7 @@ by going to the page associated with that question, by clicking an edit button.
 
             - So that I can clarify or change any part of my question.
 
-### User Story - Delete a Question
+### Delete a Question
 - As a LOGGED IN user, I want to be able to delete any of the questions I have myself written by navigating the that questions page, and clicking a delete button.
     
     - When I am on ```/questions/:id``` page...
