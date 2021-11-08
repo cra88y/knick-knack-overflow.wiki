@@ -1,3 +1,9 @@
+### Create Questions
+- As a logged in user, I want to be able to create new questions.
+  * When I'm on the /new-questions page:
+    * I can write and submit a new question.
+      * So that ask the community about my knick-knacks.
+
 ### **Demo User**
  * As an unregistered and unauthorized user, I would like an easily accessible and clear button on both the /signup and /login pages to 
    allow me to visit the site as a guest without signing up or logging in.
