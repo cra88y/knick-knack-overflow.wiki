@@ -1,8 +1,8 @@
 # Feature List
 
-# Create account
+# Create account, log in, log out, demo user
   - Users can sign up, log in, and log out.
-  - Guest account
+  - Demo user
   - Users can use certain feature while logged out (read only)
   - Logged in users directed to their questions and answers
   - Logged out users newest questions that have not been answered
