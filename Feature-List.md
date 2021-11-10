@@ -24,4 +24,4 @@
 # Vote system
  - Logged in users can upvote or downvote answers
  - Logged in users can remove up/downvotes from answers
- - All users can see their vote choice as well as answer's total vote count.\
+ - All users can see their vote choice as well as answer's total vote count
