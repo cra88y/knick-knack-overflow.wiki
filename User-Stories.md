@@ -55,5 +55,43 @@ by going to the page associated with that question, by clicking an edit button.
             - Which well then pop up a confirm model...
                 - So I may remove a question from the website I no longer wish people can see.
 
+### Create an Answer
+- As a logged in user, I want to be able to create new answer to a question.
+  * When I'm on the ```/questions/:id/answers``` page:
+    * I can write and submit a new answer to a question.
+      * So that answer community questions about knick knacks.
+
+### Update an Answer
+- Given I am a LOGGED IN user, and I want to be able to edit any of the answers that I posted
+by going to the page associated with that answer, by clicking an edit button.
+    - When I'm on ```/questions/:id/answers``` page...
+        - Then I can chose to edit the answer on that page owned by ME...
+            - So that I can clarify or change any part of my question.
+
+### Delete an Answer
+- Given I am a LOGGED IN user, and I want to be able to delete any of the answers I have myself written by navigating the that answer's page, and clicking a delete button.
+    - When I am on ```/questions/:id/answers``` page...
+        - Then I can chose to click a delete button (provided that answer is owned by me)...
+            - Which well then pop up a confirm model...
+                - So I may remove a answer from the website I no longer wish people can see.
+
+### Upvote an Answer
+- As a logged in user, I want to be able to upvote an answer to a question.
+  * When I'm on the ```/answers/:id/votes``` page:
+    * I can upvote an answer.
+      * So that I can upvote good answers regarding knick knacks.
+
+### Revoke an Upvote of an Answer
+- As a logged in user, I want to be able to revoke my upvote of an answer to a question.
+  * When I'm on the ```/answers/:id/votes``` page:
+    * I can revoke my upvote of an answer.
+      * So that I can upvote good answers regarding knick knacks.
+
+### Downvote an Answer
+- As a logged in user, I want to be able to downvote an answer to a question.
+  * When I'm on the ```/answers/:id/votes``` page:
+    * I can downvote an answer.
+      * So that I can downvote bad answers regarding knick knacks.
+
 
 TODO: VOTES, ANSWERS, AND SEARCH
