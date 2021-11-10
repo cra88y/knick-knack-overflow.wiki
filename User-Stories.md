@@ -93,5 +93,17 @@ by going to the page associated with that answer, by clicking an edit button.
     * I can downvote an answer.
       * So that I can downvote bad answers regarding knick knacks.
 
+### Revoke a Downvote to an Answer
+- As a logged in user, I want to be able to revoke my downvote of an answer to a question.
+  * When I'm on the ```/answers/:id/votes``` page:
+    * I can revoke my downvote of an answer.
+      * So that I change my mind about bad answers regarding knick knacks.
+
+### Search
+- As a logged in user, I want search by question.
+  * When I'm on the ```/questions``` page:
+    * I type in a search bar to find a question by title or content.
+      * So that I can find specific questions.
+
 
 TODO: VOTES, ANSWERS, AND SEARCH
