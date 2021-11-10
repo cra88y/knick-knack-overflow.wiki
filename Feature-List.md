@@ -1,21 +1,27 @@
 # Feature List
 
 # Create account
-  - users can sign up, log in, and log out.
-  - guest account
-  - users can use certain feature while logged out (read only)
-  - logged in users directed to their questions and answers
-  - logged out users newest questions that have not been answered
+  - Users can sign up, log in, and log out.
+  - Guest account
+  - Users can use certain feature while logged out (read only)
+  - Logged in users directed to their questions and answers
+  - Logged out users newest questions that have not been answered
 
 # Create questions while logged in
   - Logged in users can ask questions
   - Logged in users can edit/delete questions and answers
+  - All users can see questions
+
 
 # Answer questions while logged in
   - Logged in users can answer questions
+  - Logged in users can edit/delete answers
+  - All users can see the answers
 
 # Search function
-  - logged in and logged out users can search by question
+  - Logged in and logged out users can search by question
 
 # Vote system
- - logged in users can upvote and downvote answers
+ - Logged in users can upvote and downvote answers
+ - Logged in users can remove up/downvotes from answers
+ - All users can see up/downvotes
