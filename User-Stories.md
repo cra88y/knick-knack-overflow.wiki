@@ -54,3 +54,6 @@ by going to the page associated with that question, by clicking an edit button.
         - Then I can chose to click a delete button (provided that question is owned by me)...
             - Which well then pop up a confirm model...
                 - So I may remove a question from the website I no longer wish people can see.
+
+
+TODO: VOTES, ANSWERS, AND SEARCH
