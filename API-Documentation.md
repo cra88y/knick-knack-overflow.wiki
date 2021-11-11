@@ -8,7 +8,5 @@ API routes that return JSON and that will be used by the frontend routes for acc
     * `DELETE /api/answers/:id`
   * A logged in user may edit their existing answer.
     * `PUT /api/answers/:id`
-  * A logged in or logged out user may see all answers.
-    * `GET /api/answers`
   * A logged in or logged out user may see a specific answer.
      * `GET /api/answers/:id`
