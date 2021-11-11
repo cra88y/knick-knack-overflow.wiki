@@ -7,6 +7,8 @@
   - Logged in users directed to their questions and answers
   - Logged out users newest questions that have not been answered
 
+# Hosting on Heroku
+
 # Create questions while logged in
   - Logged in users can ask questions
   - Logged in users can edit/delete questions and answers
