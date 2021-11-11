@@ -73,7 +73,7 @@ by going to the page associated with that answer, by clicking an edit button.
     - When I am on ```/questions/:id/answers``` page...
         - Then I can chose to click a delete button (provided that answer is owned by me)...
             - Which well then pop up a confirm model...
-                - So I may remove a answer from the website I no longer wish people can see.
+                - So I may remove an answer from the website I no longer wish people can see.
 
 ### Upvote an Answer
 - As a logged in user, I want to be able to upvote an answer to a question.
@@ -102,7 +102,7 @@ by going to the page associated with that answer, by clicking an edit button.
 ### Search
 - As a logged in user, I want search by question.
   * When I'm on the ```/questions``` page:
-    * I type in a search bar to find a question by title or content.
+    * I can type in a search bar and click a search button to find a question by title or content.
       * So that I can find specific questions.
 
 
