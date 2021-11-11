@@ -15,7 +15,7 @@ This page displays a signup form that will send a request to the API to create t
 User profile page
 
 This page displays a users profile allowing them to update their information and view their own questions.
-* ```PATCH /users/profile```
+* ```GET /users/profile```
 
 
 ## API Routes
