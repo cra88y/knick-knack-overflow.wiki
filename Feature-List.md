@@ -9,13 +9,13 @@
 
 # Hosting on Heroku
 
-# Create questions while logged in
+# Create questions
   - Logged in users can ask questions
   - Logged in users can edit/delete questions and answers
   - All users can see questions
 
 
-# Answer questions while logged in
+# Answer questions
   - Logged in users can answer questions
   - Logged in users can edit/delete answers
   - All users can see the answers of associated questions
