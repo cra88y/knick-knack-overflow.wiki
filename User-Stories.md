@@ -34,7 +34,6 @@
     - I can view the ten most recently posted questions.
       - So that I can read and interact with the questions of my fellow knick-knackers.
 
-
 ### Create Questions
 - As a logged in user, I want to be able to create new questions.
   * When I'm on the /new-questions page:
@@ -54,6 +53,11 @@ by going to the page associated with that question, by clicking an edit button.
         - Then I can chose to click a delete button (provided that question is owned by me)...
             - Which well then pop up a confirm model...
                 - So I may remove a question from the website I no longer wish people can see.
+
+### View Answers
+- As a logged in or logged out user, I want to be able to view answers associated with question I'm viewing.
+  - When I'm on the ```/questions/:id``` page:
+    - I can view the answers to the question of the page I'm currently on so that I can read and interact with the answersof my fellow knick-knackers.
 
 ### Create an Answer
 - As a logged in user, I want to be able to create new answer to a question.
