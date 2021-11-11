@@ -11,7 +11,7 @@
 
 # Create Questions
   - Logged in users can ask questions
-  - Logged in users can edit/delete questions and answers
+  - Logged in users can edit/delete questions
   - All users can see questions
 
 
