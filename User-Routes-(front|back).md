@@ -10,7 +10,6 @@ Sign up page
 
 This page displays a signup form that will send a request to the API to create the user then redirect.
 * ```GET /users/signup```
-* ```POST /users/signup```
 
 # /profile
 User profile page
