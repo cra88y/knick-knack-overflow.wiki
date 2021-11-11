@@ -1,39 +1,28 @@
 ## Front-End Routes
-# /users/login
-Log in page
-
+#Log In Page
 This page displays a log in form that will make an API request to authenticate the user then redirect.
 * ```GET /users/login```
 
-# /signup
-Sign up page
-
+#Sign Up Page
 This page displays a signup form that will send a request to the API to create the user then redirect.
 * ```GET /users/signup```
 
-# /profile
-User profile page
-
+#User profile Page
 This page displays a users profile allowing them to update their information and view their own questions.
 * ```GET /users/:id```
 
 
 ## API Routes
-# /api/login
-Log in page
-
+#Log In
 This route authenticates a user for further logged in requests.
-* ```POST /users/login```
+* ```POST /api/users/login```
 
-# /api/signup
-Sign up page
-
+#Sign Up / Create User
 This route creates a new user in the database and then authenticates the user.
-* ```POST /users/signup```
+* ```POST /api/users/signup```
 
-# /api/users/:id
-User profile page
 
+#Edit User Information
 This route allows a user to update their stored user account information.
-* ```PATCH /users/:id```
+* ```PATCH /api/users/:id```
 
