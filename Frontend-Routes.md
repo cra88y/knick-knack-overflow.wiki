@@ -51,3 +51,18 @@ Routes that return an HTML page that the user can interact with
     - If the user is logged they may choose to answer that question
         - If the user is logged in AND owns the question, they may decide to edit / delete that question
             - ```GET /questions/:questionId```
+
+- A logged in user may search for specific questions containing matching content
+    - ```GET /questions/:keywords```
+
+- A logged in user may visit a page that contains a form for asking a new question.
+    - ```POST /api/questions/new```
+
+- A logged in user may post his/her/their own questions available publicly
+    - ```POST /api/questions/new```
+
+- A logged in user may edit their own questions
+    - ```POST /api/questions/:questionId/edit```
+
+- A logged in user may delete his/her/their own questions
+    - ```POST /api/questions/:questionId/edit```
