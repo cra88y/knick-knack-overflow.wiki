@@ -21,7 +21,7 @@ Routes that return an HTML page that the user can interact with
 *  ``` /questions ```
   * A logged in or guest user is sent to a page that has all the new questions on the website  
 
-#User Pages
+# User Pages
 * ### Log In Page
 * This page displays a log in form that will make an API request to authenticate the user then redirect.
    * ```GET /users/login```
