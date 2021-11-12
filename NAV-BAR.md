@@ -6,9 +6,9 @@
  ``` /users/logout ```
  * A logged in user is logged out of their session and redirected to the home-page("/")
 
-## Sign In
- ``` /users/signin ```
- * A user that is not logged in is sent to the sign-in page and has access to the sign-in form 
+## Sign Up
+ ``` /users/signup ```
+ * A user that is not logged in can see this button and be redirected to a sign up page
 
 ## Profile
  ``` /users/:id ```
