@@ -1,15 +1,5 @@
 # Front End Routes
 
-- A user that is not logged OR logged in may access a page that displays questions
-    - ```GET /questions```
-
-- A user who is logged in OR not logged in may go to a page containing a question and it's answers
-    - If the user is logged they may choose to answer that question
-        - If the user is logged in AND owns the question, they may decide to edit / delete that question
-            - ```/questions/:questionId```
-
-- A user that is logged in and on a page with one of their questions, may choose to edit that question
-    - ```PUT /questions/:questionId```
 
 # API Routes
 
