@@ -10,5 +10,5 @@ API routes that return JSON and that will be used by the frontend routes for acc
     * `PUT /api/answers/:id`
   * A logged in or logged out user may see a specific answer.
      * `GET /api/answers/:id`
-  * A logged in or logged out user user may see all the answers to a specific question.
+  * A logged in or logged out user may see all the answers to a specific question.
      * `GET /api/questions/:id/answers`
