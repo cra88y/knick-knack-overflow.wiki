@@ -5,17 +5,17 @@ API routes that return JSON and that will be used by the frontend routes for acc
   * A logged in user may create a new answer to an existing question without causing a refresh/redirect.
     * `POST /api/questions/:id/answers`
 
-  * A logged in user may delete their existing answer.
-    * `DELETE /api/answers/:id`
-
   * A logged in user may edit their existing answer.
-    * `PUT /api/answers/:id`
+    * `POST /api/answers/:id/edit`
 
   * A logged in or logged out user may see a specific answer.
      * `GET /api/answers/:id`
 
   * A logged in or logged out user may see all the answers to a specific question.
      * `GET /api/questions/:id/answers`
+
+  * BONUS: A logged in user may delete their existing answer.
+    * `DELETE /api/answers/:id`
 
 # User 
 ### Log In
@@ -30,7 +30,8 @@ This route creates a new user in the database and then authenticates the user.
 
 ### Edit User Information
 This route allows a user to update their stored user account information.
-* ```PATCH /api/users/:id```
+* ```POST /api/users/:id/edit```
+
 
 # Questions
 
@@ -44,10 +45,10 @@ This route allows a user to update their stored user account information.
     - ```POST /api/questions```
 
 - A logged in user may edit their own questions
-    - ```PUT /api/questions/:questionId```
+    - ```POST /api/questions/:questionId/edit```
 
 - A logged in user may delete his/her/their own questions
-    - ```DELETE /api/questions/:questionId```
+    - ```POST /api/questions/:questionId/edit```
 
 # Voting
 
