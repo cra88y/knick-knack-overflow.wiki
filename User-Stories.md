@@ -109,5 +109,3 @@ by going to the page associated with that answer, by clicking an edit button.
     * I can type in a search bar and click a search button to find a question by title or content.
       * So that I can find specific questions.
 
-
-TODO: VOTES, ANSWERS, AND SEARCH
