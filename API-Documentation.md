@@ -1,7 +1,7 @@
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
 
-## Answers
+# Answers
   * A logged in user may create a new answer to an existing question without causing a refresh/redirect.
     * `POST /api/questions/:id/answers`
   * A logged in user may delete their existing answer.
@@ -12,3 +12,17 @@ API routes that return JSON and that will be used by the frontend routes for acc
      * `GET /api/answers/:id`
   * A logged in or logged out user may see all the answers to a specific question.
      * `GET /api/questions/:id/answers`
+
+# Log In
+This route authenticates a user for further logged in requests.
+* ```POST /api/users/login```
+
+# Sign Up / Create User
+
+This route creates a new user in the database and then authenticates the user.
+* ```POST /api/users/signup```
+
+
+# Edit User Information
+This route allows a user to update their stored user account information.
+* ```PATCH /api/users/:id```
