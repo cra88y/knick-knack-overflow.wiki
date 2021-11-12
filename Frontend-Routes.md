@@ -56,13 +56,13 @@ Routes that return an HTML page that the user can interact with
     - ```GET /questions/:keywords```
 
 - A logged in user may visit a page that contains a form for asking a new question.
-    - ```POST /api/questions/new```
+    - ```GET /questions/new```
 
 - A logged in user may post his/her/their own questions available publicly
-    - ```POST /api/questions/new```
+    - ```POST /questions/new```
 
 - A logged in user may edit their own questions
-    - ```POST /api/questions/:questionId/edit```
+    - ```POST /questions/:questionId/edit```
 
 - A logged in user may delete his/her/their own questions
-    - ```POST /api/questions/:questionId/edit```
+    - ```POST /questions/:questionId/delete```
