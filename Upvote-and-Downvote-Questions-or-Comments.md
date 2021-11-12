@@ -20,7 +20,7 @@
 
 ## Delete Downvote on Question
  ``` DELETE /api/questions/:id/downvote ```
- * A logged in user will be able to delete an downvote on a question
+ * A logged in user will be able to delete a downvote on a question
 
 ## Delete Upvote on Comment
  ``` DELETE /api/comments/:id/upvote  ```
@@ -28,4 +28,4 @@
 
 ## Delete Downvote on Comment 
  ``` DELETE /api/comments/:id/downvote ```
- * A logged in user will be able to delete an downvote on a comment
+ * A logged in user will be able to delete a downvote on a comment
