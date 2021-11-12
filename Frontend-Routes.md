@@ -1,7 +1,7 @@
 Routes that return an HTML page that the user can interact with
 
 ### Navigation bar (on every page)
-## Log In
+  - # Log In
 ``` /users/login ```
  * A user that is not logged in is sent to the log-in page and has access to the log-in form 
 
