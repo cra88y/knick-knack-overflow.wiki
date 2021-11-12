@@ -45,8 +45,3 @@ Routes that return an HTML page that the user can interact with
 
 - A user that is logged in and on a page with one of their questions, may choose to edit that question
     - ```PUT /questions/:questionId```
-
-
-## `/questions/:id/`
-  * `questions/:id`  
-  * `questions/:id/answers`
