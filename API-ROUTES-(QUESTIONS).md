@@ -2,6 +2,7 @@
 
 
 # API Routes
+# Questions
 
 - A user that is not logged OR logged in in may view questions on the site
     - ```GET /api/questions```
