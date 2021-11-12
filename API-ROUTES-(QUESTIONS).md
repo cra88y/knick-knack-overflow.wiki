@@ -19,3 +19,5 @@
     - ```DELETE /api/questions/:questionId```
 
 
+- A user that is logged in and on a page with one of their questions, may choose to edit that question
+    - ```PUT /questions/:questionId```
