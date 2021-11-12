@@ -43,6 +43,9 @@ Routes that return an HTML page that the user can interact with
         - If the user is logged in AND owns the question, they may decide to edit / delete that question
             - ```GET /questions/:questionId```
 
+- A user that is logged in and on a page with one of their questions, may choose to edit that question
+    - ```PUT /questions/:questionId```
+
 
 
 ## `/questions/:id/`
