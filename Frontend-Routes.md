@@ -34,17 +34,16 @@ Routes that return an HTML page that the user can interact with
 * This page displays a users profile allowing them to update their information and view their own questions.
    * ```GET /users/:id```
 
-### Questions pages
+# Questions pages
 - A user that is not logged OR logged in may access a page that displays new questions
     - ```GET /questions```
 
 - A user who is logged in OR not logged in may go to a page containing a question and it's answers
     - If the user is logged they may choose to answer that question
         - If the user is logged in AND owns the question, they may decide to edit / delete that question
-            - ```/questions/:questionId```
+            - ```GET /questions/:questionId```
 
-- A user that is logged in and on a page with one of their questions, may choose to edit that question
-    - ```PUT /questions/:questionId```
+
 
 ## `/questions/:id/`
   * `questions/:id`  
