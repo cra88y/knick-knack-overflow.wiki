@@ -23,16 +23,24 @@ Routes that return an HTML page that the user can interact with
 
 # User Pages
 * ### Log In Page
-* This page displays a log in form that will make an API request to authenticate the user then redirect.
-   * ```GET /users/login```
+  * This page displays a log in form that will make an API request to authenticate the user then redirect.
+    * ```GET /users/login```
+  * This route authenticates a user for further logged in requests.
+    * ```POST /api/users/login```
 
 * ### Sign Up Page
-* This page displays a signup form that will send a request to the API to create the user then redirect.
-   * ```GET /users/signup```
+  * This page displays a signup form that will send a request to the API to create the user then redirect.
+    * ```GET /users/signup```
+  * This route creates a new user in the database and then authenticates the user.
+    * ```POST /api/users/signup```
 
 * ### User profile Page
-* This page displays a users profile allowing them to update their information and view their own questions.
-   * ```GET /users/:id```
+  * This page displays a users profile allowing them to update their information and view their own questions.
+    * ```GET /users/:id```
+
+### Edit User Information
+* This route allows a user to update their stored user account information.
+   * ```POST /api/users/:id/edit```
 
 # Questions pages
 - A user that is not logged OR logged in may access a page that displays new questions
