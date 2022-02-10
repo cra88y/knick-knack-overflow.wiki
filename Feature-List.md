@@ -1,5 +1,3 @@
-# Feature List
-
 # Create account, Log In, Log Out, Demo User
   - Users can sign up, log in, and log out.
   - Demo user
