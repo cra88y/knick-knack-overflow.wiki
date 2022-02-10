@@ -1,3 +1,3 @@
 ## Schema of the PostgresQL database
 
-![Database schema (made on dbdiagram.io)](https://github.com/cra88y/knick-knack-overflow/blob/main/Screen%20Shot%202021-11-12%20at%2010.29.30%20AM.png)
+![Database schema (made on dbdiagram.io)](https://user-images.githubusercontent.com/71196340/141500901-de6c6702-c971-4cf3-8c3c-7c58d1f6a854.png)
